@@ -1,0 +1,1 @@
+This page is a placeholder for the core gameplay mechanics of Mechnician.
