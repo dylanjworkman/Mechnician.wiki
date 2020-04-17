@@ -1,3 +1,4 @@
-Player movement is controlled using the A and D keys allowing the user to move along the horizontal axis.
-
-Spacebar is used to command the player to jump.
+A Key - Move Left
+S Key - Move Right
+Spacebar - Jump
+Left Mouse Button - Fire a Laser in the Direction the Mech is Facing
