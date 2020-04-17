@@ -1,0 +1,1 @@
+In Mechnician, you play as a mech pilot in the middle of a planetary war. Your mech has taken heavy damage and you have been left in the middle of an active warzone with no backup. You must repair your mech by collecting parts from other broken machinery including weapons systems to increase the fire power of your mech as well as other parts to increase agility and strength.
