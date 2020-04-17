@@ -1,1 +1,1 @@
-This page is a placeholder for the core gameplay mechanics of Mechnician.
+Throughout Mechnician, you will find destructible walls which can be fired upon with the weapons system attached to your mech, allowing you to progress through the level.
